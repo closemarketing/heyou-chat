@@ -1,5 +1,7 @@
 # Project
 
+Heyou Chat: WordPress plugin that loads the Heyou chat widget and syncs content with Heyou through a signed REST API and webhooks. All code, comments, issues and pull requests are written in English.
+
 ## Coding Standards
 
 Enforced by `.phpcs.xml.dist` (WordPress Coding Standards):
@@ -7,8 +9,8 @@ Enforced by `.phpcs.xml.dist` (WordPress Coding Standards):
 - **Tabs** for indentation (never spaces)
 - **Yoda conditions** always (`if ( 'value' === $var )`)
 - PHP inline comments start with capital letter, end with period; keep them concise
-- Global prefixes: `formscrm_`, `FormsCRM_`, `CRMLIB_`, `GFCRM`, `fcrm_`, `FCRM_`
-- Text domain: `formscrm`
+- Global prefixes: `heyou_`, `Heyou_`, `HEYOU_`
+- Text domain: `heyou-chat` (plugin name: Heyou Chat)
 - Align consecutive `=` assignments vertically — use the minimum spaces needed to reach column alignment, one space on each side of the operator
 - **JavaScript**: Vanilla JS only — no jQuery
 - PHPStan runs at level 1 against `includes/` using bootstrap at `tests/phpstan-bootstrap.php`
@@ -21,13 +23,10 @@ All commands run from this directory (`wp-content/plugins/slug/`):
 
 | Command | Purpose |
 |---|---|
-| `composer lint` | Run PHP_CodeSniffer (WordPress coding standards) |
-| `composer format` | Auto-fix coding standard issues |
-| `composer phpstan` | Run PHPStan static analysis (level 1, `includes/` only) |
-| `composer test` | Run PHPUnit integration tests (requires MySQL with `wordpress_test` DB) |
-| `composer test-debug` | Run PHPUnit with Xdebug enabled |
-| `composer test-install` | Install WordPress test suite and create test DB |
-| `npm run wp` | Start WordPress Playground at http://127.0.0.1 (no MySQL needed) |
+| `phpcs --standard=.phpcs.xml.dist .` | Run PHP_CodeSniffer (WordPress coding standards) |
+| `phpcbf --standard=.phpcs.xml.dist .` | Auto-fix coding standard issues |
+
+PHPStan, PHPUnit and Composer scripts are not set up yet.
 
 **Run a single test file:**
 ```bash
