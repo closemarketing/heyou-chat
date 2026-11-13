@@ -46,3 +46,8 @@ docs/
 # Lang
 *.pot
 *.po
+
+# Lint and test tooling
+vendor/
+phpstan.neon.dist
+.phplint.yml
