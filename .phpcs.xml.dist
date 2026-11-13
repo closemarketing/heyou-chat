@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ruleset name="Heyou Chat">
+	<description>WordPress Coding Standards for Heyou Chat.</description>
+	<file>.</file>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<arg name="extensions" value="php"/>
+	<arg value="ps"/>
+	<config name="testVersion" value="7.4-"/>
+	<rule ref="WordPress"/>
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array"><element value="heyou-connector"/></property>
+		</properties>
+	</rule>
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="heyou"/>
+				<element value="Heyou"/>
+				<element value="HEYOU"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>
