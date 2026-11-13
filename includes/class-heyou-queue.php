@@ -2,7 +2,7 @@
 /**
  * Delivery queue: Action Scheduler when available, WP-Cron otherwise.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;

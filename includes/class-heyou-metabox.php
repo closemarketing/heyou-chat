@@ -2,7 +2,7 @@
 /**
  * "Exclude from Heyou" meta box.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -35,7 +35,7 @@ class Heyou_Metabox {
 		foreach ( Heyou_Settings::get_post_types() as $post_type ) {
 			add_meta_box(
 				'heyou-exclude',
-				__( 'Heyou', 'heyou-connector' ),
+				__( 'Heyou', 'heyou-chat' ),
 				array( __CLASS__, 'render' ),
 				$post_type,
 				'side',
@@ -55,7 +55,7 @@ class Heyou_Metabox {
 		?>
 		<label>
 			<input type="checkbox" name="heyou_exclude" value="1" <?php checked( (bool) get_post_meta( $post->ID, Heyou_Content_Mapper::META_EXCLUDE, true ) ); ?> />
-			<?php esc_html_e( 'Exclude from Heyou', 'heyou-connector' ); ?>
+			<?php esc_html_e( 'Exclude from Heyou', 'heyou-chat' ); ?>
 		</label>
 		<?php
 	}

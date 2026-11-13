@@ -8,7 +8,7 @@
  *  - X-Heyou-Signature: hex HMAC-SHA256 of "{timestamp}\n{METHOD}\n{route}\n{body}"
  *                       using the shared secret.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -34,7 +34,7 @@ class Heyou_Auth {
 		$secret  = Heyou_Settings::get_secret();
 
 		if ( '' === $api_key || '' === $secret ) {
-			return new WP_Error( 'heyou_not_configured', __( 'Heyou Connector is not configured.', 'heyou-connector' ), array( 'status' => 503 ) );
+			return new WP_Error( 'heyou_not_configured', __( 'Heyou Chat is not configured.', 'heyou-chat' ), array( 'status' => 503 ) );
 		}
 
 		$key       = (string) $request->get_header( 'x-heyou-key' );
@@ -93,6 +93,6 @@ class Heyou_Auth {
 	 * @return WP_Error
 	 */
 	private static function unauthorized() {
-		return new WP_Error( 'heyou_unauthorized', __( 'Invalid or missing credentials.', 'heyou-connector' ), array( 'status' => 401 ) );
+		return new WP_Error( 'heyou_unauthorized', __( 'Invalid or missing credentials.', 'heyou-chat' ), array( 'status' => 401 ) );
 	}
 }

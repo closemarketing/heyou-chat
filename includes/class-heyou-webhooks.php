@@ -2,7 +2,7 @@
 /**
  * Listens to content changes and queues webhook deliveries.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;

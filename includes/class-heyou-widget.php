@@ -5,7 +5,7 @@
  * Outputs the Heyou widget script on the public site:
  * <script src="https://chat.heyou.es/widget.js" data-channel="..." async></script>
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;

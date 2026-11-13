@@ -10,7 +10,7 @@ Enforced by `.phpcs.xml.dist` (WordPress Coding Standards):
 - **Yoda conditions** always (`if ( 'value' === $var )`)
 - PHP inline comments start with capital letter, end with period; keep them concise
 - Global prefixes: `heyou_`, `Heyou_`, `HEYOU_`
-- Text domain: `heyou-connector` (plugin name: Heyou Chat; repository and slug keep `heyou-connector`)
+- Text domain: `heyou-chat` (plugin name: Heyou Chat)
 - Align consecutive `=` assignments vertically — use the minimum spaces needed to reach column alignment, one space on each side of the operator
 - **JavaScript**: Vanilla JS only — no jQuery
 - PHPStan runs at level 1 against `includes/` using bootstrap at `tests/phpstan-bootstrap.php`

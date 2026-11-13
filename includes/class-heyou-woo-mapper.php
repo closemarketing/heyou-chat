@@ -2,7 +2,7 @@
 /**
  * Maps WooCommerce products to JSON. Only used when WooCommerce is active.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,7 +2,7 @@
 /**
  * Maps posts and pages to a clean JSON structure.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,7 +2,7 @@
 /**
  * REST API: /status, /items and /item/<id>.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -106,7 +106,7 @@ class Heyou_Rest_API {
 
 		return rest_ensure_response(
 			array(
-				'plugin_version' => HEYOU_CONNECTOR_VERSION,
+				'plugin_version' => HEYOU_CHAT_VERSION,
 				'wp_version'     => get_bloginfo( 'version' ),
 				'site_url'       => home_url(),
 				'woocommerce'    => heyou_has_woocommerce(),
@@ -128,7 +128,7 @@ class Heyou_Rest_API {
 
 		if ( '' !== $type ) {
 			if ( ! in_array( $type, $enabled, true ) ) {
-				return new WP_Error( 'heyou_invalid_type', __( 'Content type not enabled.', 'heyou-connector' ), array( 'status' => 400 ) );
+				return new WP_Error( 'heyou_invalid_type', __( 'Content type not enabled.', 'heyou-chat' ), array( 'status' => 400 ) );
 			}
 			$enabled = array( $type );
 		}
@@ -157,7 +157,7 @@ class Heyou_Rest_API {
 		if ( '' !== $modified_after ) {
 			$timestamp = strtotime( $modified_after );
 			if ( false === $timestamp ) {
-				return new WP_Error( 'heyou_invalid_date', __( 'Invalid modified_after date.', 'heyou-connector' ), array( 'status' => 400 ) );
+				return new WP_Error( 'heyou_invalid_date', __( 'Invalid modified_after date.', 'heyou-chat' ), array( 'status' => 400 ) );
 			}
 			$args['date_query'] = array(
 				array(
@@ -183,7 +183,7 @@ class Heyou_Rest_API {
 		$post = get_post( (int) $request['id'] );
 
 		if ( ! $post || 'publish' !== $post->post_status || ! Heyou_Content_Mapper::is_exposable( $post ) ) {
-			return new WP_Error( 'heyou_not_found', __( 'Item not found.', 'heyou-connector' ), array( 'status' => 404 ) );
+			return new WP_Error( 'heyou_not_found', __( 'Item not found.', 'heyou-chat' ), array( 'status' => 404 ) );
 		}
 
 		return rest_ensure_response( Heyou_Content_Mapper::map( $post ) );

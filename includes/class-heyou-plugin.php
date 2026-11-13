@@ -2,7 +2,7 @@
 /**
  * Plugin bootstrap: loads modules and registers hooks.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -66,7 +66,7 @@ final class Heyou_Plugin {
 		);
 
 		foreach ( $files as $file ) {
-			require_once HEYOU_CONNECTOR_PATH . 'includes/' . $file;
+			require_once HEYOU_CHAT_PATH . 'includes/' . $file;
 		}
 	}
 
@@ -76,7 +76,7 @@ final class Heyou_Plugin {
 	 * @return void
 	 */
 	public function load_textdomain() {
-		load_plugin_textdomain( 'heyou-connector', false, dirname( plugin_basename( HEYOU_CONNECTOR_FILE ) ) . '/languages' );
+		load_plugin_textdomain( 'heyou-chat', false, dirname( plugin_basename( HEYOU_CHAT_FILE ) ) . '/languages' );
 	}
 
 	/**
@@ -85,7 +85,7 @@ final class Heyou_Plugin {
 	 * @return void
 	 */
 	public static function activate() {
-		require_once HEYOU_CONNECTOR_PATH . 'includes/class-heyou-settings.php';
+		require_once HEYOU_CHAT_PATH . 'includes/class-heyou-settings.php';
 		Heyou_Settings::ensure_defaults();
 	}
 }

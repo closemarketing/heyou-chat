@@ -2,7 +2,7 @@
 /**
  * Removes all plugin data on uninstall.
  *
- * @package Heyou_Connector
+ * @package Heyou_Chat
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;

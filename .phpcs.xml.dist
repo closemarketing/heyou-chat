@@ -10,7 +10,7 @@
 	<rule ref="WordPress"/>
 	<rule ref="WordPress.WP.I18n">
 		<properties>
-			<property name="text_domain" type="array"><element value="heyou-connector"/></property>
+			<property name="text_domain" type="array"><element value="heyou-chat"/></property>
 		</properties>
 	</rule>
 	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
