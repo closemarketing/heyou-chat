@@ -38,4 +38,9 @@ require_once HEYOU_CHAT_PATH . 'includes/class-heyou-plugin.php';
 
 register_activation_hook( __FILE__, array( 'Heyou_Plugin', 'activate' ) );
 
-add_action( 'plugins_loaded', array( 'Heyou_Plugin', 'instance' ) );
+add_action(
+	'plugins_loaded',
+	static function () {
+		Heyou_Plugin::instance();
+	}
+);

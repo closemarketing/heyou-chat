@@ -1,0 +1,35 @@
+{
+	"name": "closemarketing/heyou-chat",
+	"description": "Heyou Chat: chat widget and content connector for WordPress.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=7.4"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"phpstan/extension-installer": true
+		},
+		"platform": {
+			"php": "7.4.33"
+		}
+	},
+	"require-dev": {
+		"phpstan/phpstan": "^2.3",
+		"wp-coding-standards/wpcs": "^3.4",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"phpstan/extension-installer": "^1.4",
+		"yoast/phpunit-polyfills": "^1.0",
+		"wp-phpunit/wp-phpunit": "^6.3",
+		"phpunit/phpunit": "^9.6",
+		"php-stubs/woocommerce-stubs": "^11.3"
+	},
+	"scripts": {
+		"lint": "phpcs --standard=.phpcs.xml.dist",
+		"format": "phpcbf --standard=.phpcs.xml.dist",
+		"phpstan": "phpstan analyse --memory-limit=2048M",
+		"test": "phpunit",
+		"test-install": "bash bin/install-wp-tests.sh wordpress_test root 'root' 127.0.0.1 latest"
+	}
+}
