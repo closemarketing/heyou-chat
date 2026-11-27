@@ -51,8 +51,8 @@ class WidgetTest extends WP_UnitTestCase {
 		$tag = $this->render_tag();
 
 		$this->assertStringContainsString( 'data-channel="wk_TEST123"', $tag );
-		$this->assertStringContainsString( 'data-host="https://chat.heyou.es"', $tag );
-		$this->assertStringContainsString( 'src="https://chat.heyou.es/widget.js"', $tag );
+		$this->assertStringContainsString( 'data-host="https://app.heyou.es"', $tag );
+		$this->assertStringContainsString( 'src="https://app.heyou.es/widget.js"', $tag );
 	}
 
 	/**
@@ -80,8 +80,8 @@ class WidgetTest extends WP_UnitTestCase {
 	public function test_rocket_exclusions_add_widget_pattern() {
 		$result = Heyou_Widget::rocket_exclusions( array( 'existing' ) );
 
-		$this->assertSame( array( 'existing', 'chat\.heyou\.es/widget\.js' ), $result );
-		$this->assertSame( array( 'chat\.heyou\.es/widget\.js' ), Heyou_Widget::rocket_exclusions( null ) );
+		$this->assertSame( array( 'existing', 'app\.heyou\.es/widget\.js' ), $result );
+		$this->assertSame( array( 'app\.heyou\.es/widget\.js' ), Heyou_Widget::rocket_exclusions( null ) );
 	}
 
 	/**

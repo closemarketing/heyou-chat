@@ -20,7 +20,7 @@ Adds the Heyou chat widget to your site and syncs your content and WooCommerce p
 
 = External service =
 
-When the widget is enabled, visitors' browsers load `https://chat.heyou.es/widget.js` from Heyou. When a webhook URL is configured, content changes are sent to that URL.
+When the widget is enabled, visitors' browsers load `https://app.heyou.es/widget.js` from Heyou. When a webhook URL is configured, content changes are sent to that URL.
 
 == Changelog ==
 
