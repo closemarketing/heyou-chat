@@ -3,7 +3,7 @@
  * Front-end chat widget embed.
  *
  * Outputs the Heyou widget script on the public site:
- * <script src="https://chat.heyou.es/widget.js" data-channel="..." async></script>
+ * <script src="https://app.heyou.es/widget.js" data-channel="..." async></script>
  *
  * @package Heyou_Chat
  */
@@ -23,7 +23,7 @@ class Heyou_Widget {
 	/**
 	 * Default widget script URL.
 	 */
-	const DEFAULT_SRC = 'https://chat.heyou.es/widget.js';
+	const DEFAULT_SRC = 'https://app.heyou.es/widget.js';
 
 	/**
 	 * Register hooks.
