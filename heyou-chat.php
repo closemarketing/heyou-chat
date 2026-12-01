@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       Heyou Chat
- * Plugin URI:        https://github.com/closemarketing/heyou-chat
+ * Plugin URI:        https://heyou.es/
  * Description:       Adds the Heyou chat widget to your site and connects your content (posts, pages and WooCommerce products) with Heyou through a signed REST API and webhooks.
  * Version:           0.1.0
  * Requires at least: 6.4
