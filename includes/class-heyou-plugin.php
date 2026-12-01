@@ -37,7 +37,6 @@ final class Heyou_Plugin {
 	private function __construct() {
 		$this->load_modules();
 
-
 		Heyou_Settings::init();
 		Heyou_Rest_API::init();
 		Heyou_Metabox::init();
