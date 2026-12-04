@@ -59,4 +59,6 @@ Published on WordPress.org as `heyou-chat` (SVN owner account: `closetechnology`
 
 Readme or `.wordpress-org/` changes merged to `main` are pushed to SVN on their own by `.github/workflows/wporg-assets.yml`, without a new version.
 
+The Live Preview on WordPress.org uses `.wordpress-org/blueprints/blueprint.json` (installs the plugin from WordPress.org and opens Settings > Heyou Chat).
+
 Do not deploy manually. Both workflows need the `SVN_USERNAME` and `SVN_PASSWORD` repository secrets.
