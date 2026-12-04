@@ -61,4 +61,4 @@ Readme or `.wordpress-org/` changes merged to `main` are pushed to SVN on their 
 
 The Live Preview on WordPress.org uses `.wordpress-org/blueprints/blueprint.json` (installs the plugin from WordPress.org and opens Settings > Heyou Chat).
 
-Do not deploy manually. Both workflows use the organization secrets `SVN_USERNAME_CTECH` and `SVN_PASSWORD_CTECH`.
+Do not deploy manually. Both workflows use the `SVN_USERNAME` and `SVN_PASSWORD` secrets.
