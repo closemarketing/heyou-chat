@@ -37,8 +37,6 @@ final class Heyou_Plugin {
 	private function __construct() {
 		$this->load_modules();
 
-		add_action( 'init', array( $this, 'load_textdomain' ) );
-
 		Heyou_Settings::init();
 		Heyou_Rest_API::init();
 		Heyou_Metabox::init();
@@ -68,15 +66,6 @@ final class Heyou_Plugin {
 		foreach ( $files as $file ) {
 			require_once HEYOU_CHAT_PATH . 'includes/' . $file;
 		}
-	}
-
-	/**
-	 * Load translations.
-	 *
-	 * @return void
-	 */
-	public function load_textdomain() {
-		load_plugin_textdomain( 'heyou-chat', false, dirname( plugin_basename( HEYOU_CHAT_FILE ) ) . '/languages' );
 	}
 
 	/**
