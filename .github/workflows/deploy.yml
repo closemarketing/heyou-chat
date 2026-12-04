@@ -35,8 +35,8 @@ jobs:
         with:
           generate-zip: true
         env:
-          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
-          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME_CTECH }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD_CTECH }}
           SLUG: heyou-chat
 
       - name: Attach zip to GitHub release

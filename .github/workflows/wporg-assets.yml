@@ -19,7 +19,7 @@ jobs:
       - name: Update readme and assets
         uses: 10up/action-wordpress-plugin-asset-update@stable
         env:
-          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
-          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME_CTECH }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD_CTECH }}
           SLUG: heyou-chat
           IGNORE_OTHER_FILES: true
