@@ -8,11 +8,11 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-An AI chat that answers your customers 24/7 with your own content and takes orders right in the conversation. Web, WhatsApp, Instagram and Messenger.
+AI chat that answers your customers 24/7 with your own content and takes orders in the conversation. Requires a Heyou account.
 
 == Description ==
 
-**Heyou Chat puts an AI sales and support assistant on your website.** It answers your visitors in seconds, day and night, using what is already on your site: pages, posts and WooCommerce products. When a question needs a person, the conversation goes to your team with the full context.
+**Heyou Chat connects your website to your [Heyou](https://heyou.es/) account and puts an AI sales and support assistant on it.** It answers your visitors in seconds, day and night, using what is already on your site: pages, posts and WooCommerce products. When a question needs a person, the conversation goes to your team with the full context.
 
 The same assistant also works on WhatsApp, Instagram and Facebook Messenger, so your customers can write wherever they prefer and your team replies to everyone from a single inbox.
 
@@ -46,16 +46,23 @@ Orders currently go to Holded, with more ERP integrations on the way.
 * Lets you exclude any post, page or product from Heyou with one checkbox.
 * Includes WooCommerce products (prices, stock, images and attributes) only when WooCommerce is active.
 
-A Heyou account is required. Request a demo at [heyou.es](https://heyou.es/).
+= Requirements =
+
+**A Heyou account is required.** The plugin does nothing on its own: it connects your site to the Heyou service. Request a demo at [heyou.es](https://heyou.es/) to get your account and channel key.
 
 == Installation ==
 
-1. Install and activate Heyou Chat from Plugins > Add New.
-2. Go to Settings > Heyou Chat.
-3. Paste the channel key from your Heyou account and enable the widget.
-4. Optional: copy the API key and secret into Heyou, and add the webhook URL Heyou gives you, so your content stays in sync.
+1. Get a Heyou account at [heyou.es](https://heyou.es/). You will need the channel key from it.
+2. Install and activate Heyou Chat from Plugins > Add New.
+3. Go to Settings > Heyou Chat.
+4. Paste the channel key from your Heyou account and enable the widget.
+5. Optional: copy the API key and secret into Heyou, and add the webhook URL Heyou gives you, so your content stays in sync.
 
 == Frequently Asked Questions ==
+
+= Do I need a Heyou account? =
+
+Yes. The plugin connects your site to Heyou, so you need an account first. Request a demo at [heyou.es](https://heyou.es/) and the Close team will set it up with you.
 
 = Do I need technical knowledge? =
 
