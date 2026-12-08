@@ -1,5 +1,5 @@
 === Heyou Chat ===
-Contributors: closetechnology, closemarketing
+Contributors: closetechnology, closemarketing, davidperez
 Tags: chat, chatbot, ai chatbot, whatsapp, woocommerce
 Requires at least: 6.4
 Tested up to: 7.2
